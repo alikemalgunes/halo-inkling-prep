@@ -22,6 +22,7 @@ Metrik: **pass@1** (unit test) + **format uyumu** (import yok, tek `def`)
 - `LAUNCH.md` — onay gelince yapılacaklar (4 değişken + komutlar + kapılar)
 - `configs/sft.yaml` — Halo SFT config (model adı PLACEHOLDER)
 - `scripts/gen_synthetic.py` — Mistral teacher ile veri üretimi
-- `eval/tasks.jsonl` — 10 eval sorusu (150-200'ye çıkarılacak)
+- `eval/tasks.jsonl` — **150 eval sorusu** (held-out, eğitime girmez)
+- `eval/make_tasks.py` — 28 özgün template'den 140 varyasyon üretti (10 → 150)
 - `eval/run.py` — pass@1 + format runner
 - `data/provenance.md` — veri kaynak/lisans tablosu
